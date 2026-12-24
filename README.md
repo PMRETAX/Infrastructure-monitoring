@@ -30,6 +30,6 @@ Self-hosted infrastructure and availability monitoring lab built on VMware NAT (
 
 ## Screenshots
 
-- `screenshots/kuma-dashboard.png` — Healthy baseline (`DC01` and `PC01` checks)
-- `screenshots/kuma-pc01-down.png` — Simulated `PC01` outage (`Down` event)
-- `screenshots/kuma-pc01-recovered.png` — Recovery back to `Up`
+Healthy baseline (`DC01` and `PC01` checks) ![Dashboard](screenshots/kuma-dashboard.png) 
+Simulated `PC01` outage (`Down` event) ![PC01 Down](screenshots/kuma-pc01-down.png)
+Recovery back to `Up` ![PC01 Recovered](screenshots/kuma-pc01-recovered.png) 
