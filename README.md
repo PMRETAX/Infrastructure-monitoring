@@ -1,4 +1,9 @@
 # Infrastructure Monitoring Lab (Uptime Kuma)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Debian](https://img.shields.io/badge/Debian_Bookworm-A81D33?style=flat-square&logo=debian&logoColor=white)
+![Uptime Kuma](https://img.shields.io/badge/Uptime_Kuma-5CDD8B?style=flat-square&logo=uptimekuma&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Windows 11](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square&logo=windows11&logoColor=white)
 
 Self-hosted infrastructure and availability monitoring lab built on VMware NAT (`192.168.191.0/24`).  
 **DEB01** runs **Uptime Kuma** in Docker to monitor a Windows Server domain controller (**DC01**) and a domain-joined Windows client (**PC01**).
